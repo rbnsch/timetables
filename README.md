@@ -31,10 +31,10 @@ Nicht per Doppelklick öffnen – der Browser darf dann aus `file://` kein JSON 
 Stattdessen im Projektordner:
 
 ```bash
-python3 -m http.server 8099
+python3 -m http.server 8100
 ```
 
-Dann <http://localhost:8099> aufrufen.
+Dann <http://localhost:8100> aufrufen.
 
 ## Auf GitHub Pages veröffentlichen
 

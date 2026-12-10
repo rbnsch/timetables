@@ -1,0 +1,39 @@
+{
+  "id": "44-stutyard-2026",
+  "name": "44 x Stutyard",
+  "venue": "Messe Stuttgart",
+  "dayBoundaryHour": 10,
+
+  "theme": {
+    "accent": "#c14030",
+    "accentFg": "#ffffff",
+    "bg": "#110f0f",
+    "bgRaised": "#1f1717",
+    "bgSunken": "#0a0909",
+    "line": "#4d3031",
+    "lineSoft": "#2d1e1f",
+    "fg": "#f7f6f6",
+    "fgDim": "#b3a5a5",
+    "fgFaint": "#7a6566",
+    "live": "#ffffff"
+  },
+
+  "days": [
+    { "id": "d1", "label": "Samstag", "date": "2026-12-12" }
+  ],
+
+  "floors": [
+    { "id": "main", "name": "Mainfloor", "color": "#c14030" }
+  ],
+
+  "sets": [
+    { "id": "s01", "day": "d1", "floor": "main", "artist": "DJ ANGEL", "start": "21:00", "end": "22:30" },
+    { "id": "s02", "day": "d1", "floor": "main", "artist": "SERAFINA", "start": "22:30", "end": "00:00" },
+    { "id": "s03", "day": "d1", "floor": "main", "artist": "SOMEWHEN B2B AZZEL447", "start": "00:00", "end": "01:30" },
+    { "id": "s04", "day": "d1", "floor": "main", "artist": "UEBERREST", "start": "01:30", "end": "02:30" },
+    { "id": "s05", "day": "d1", "floor": "main", "artist": "KOBOSIL", "start": "02:30", "end": "04:00" },
+    { "id": "s06", "day": "d1", "floor": "main", "artist": "SECRET B2B SECRET", "start": "04:00", "end": "05:30" },
+    { "id": "s07", "day": "d1", "floor": "main", "artist": "NIKOLINA", "start": "05:30", "end": "07:00" },
+    { "id": "s08", "day": "d1", "floor": "main", "artist": "B2B2B2B", "start": "07:00", "end": "08:00" }
+  ]
+}
