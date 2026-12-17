@@ -1,0 +1,38 @@
+{
+  "id": "unreal-stutyard-2026",
+  "name": "Unreal x Stutyard",
+  "venue": "Messe Stuttgart",
+  "dayBoundaryHour": 10,
+
+  "theme": {
+    "accent": "#f21a06",
+    "accentFg": "#fff4f0",
+    "bg": "#080607",
+    "bgRaised": "#19171a",
+    "bgSunken": "#040303",
+    "line": "#3e3d40",
+    "lineSoft": "#2c2c2d",
+    "fg": "#fff4f0",
+    "fgDim": "#a2a1a7",
+    "fgFaint": "#707074",
+    "live": "#ffffff"
+  },
+
+  "days": [
+    { "id": "d1", "label": "Freitag", "date": "2026-12-18" }
+  ],
+
+  "floors": [
+    { "id": "main", "name": "Mainfloor", "color": "#f21a06" }
+  ],
+
+  "sets": [
+    { "id": "s01", "day": "d1", "floor": "main", "artist": "EMILIJA", "start": "21:00", "end": "23:00" },
+    { "id": "s02", "day": "d1", "floor": "main", "artist": "JOHANNES SCHUSTER", "start": "23:00", "end": "00:30" },
+    { "id": "s03", "day": "d1", "floor": "main", "artist": "NOVAH", "start": "00:30", "end": "02:00" },
+    { "id": "s04", "day": "d1", "floor": "main", "artist": "NICO MORENO", "start": "02:00", "end": "03:00" },
+    { "id": "s05", "day": "d1", "floor": "main", "artist": "KUKO", "note": "Live", "start": "03:00", "end": "04:30" },
+    { "id": "s06", "day": "d1", "floor": "main", "artist": "WINSON", "start": "04:30", "end": "06:00" },
+    { "id": "s07", "day": "d1", "floor": "main", "artist": "A.N.I.", "start": "06:00", "end": "08:00" }
+  ]
+}
