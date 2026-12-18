@@ -33,6 +33,6 @@
     { "id": "s04", "day": "d1", "floor": "main", "artist": "NICO MORENO", "start": "02:00", "end": "03:00" },
     { "id": "s05", "day": "d1", "floor": "main", "artist": "KUKO", "note": "Live", "start": "03:00", "end": "04:30" },
     { "id": "s06", "day": "d1", "floor": "main", "artist": "WINSON", "start": "04:30", "end": "06:00" },
-    { "id": "s07", "day": "d1", "floor": "main", "artist": "A.N.I.", "start": "06:00", "end": "07:00" }
+    { "id": "s07", "day": "d1", "floor": "main", "artist": "A.N.I.", "start": "06:00", "end": "08:00" }
   ]
 }
