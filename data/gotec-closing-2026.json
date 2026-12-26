@@ -1,0 +1,46 @@
+{
+  "id": "gotec-closing-2026",
+  "name": "Gotec Closing 2026",
+  "venue": "Gotec, Karlsruhe",
+  "dayBoundaryHour": 10,
+
+  "theme": {
+    "accent": "#acbcb0",
+    "accentFg": "#2a0308",
+    "bg": "#160306",
+    "bgRaised": "#29090e",
+    "bgSunken": "#0d0204",
+    "line": "#5c1a22",
+    "lineSoft": "#3d1016",
+    "fg": "#fff3f3",
+    "fgDim": "#d3a5a8",
+    "fgFaint": "#a06a6e",
+    "live": "#ffffff"
+  },
+
+  "days": [
+    { "id": "d1", "label": "Samstag", "date": "2026-12-26" }
+  ],
+
+  "floors": [
+    { "id": "main", "name": "Mainfloor", "color": "#d2323c" },
+    { "id": "boiler", "name": "Boiler", "color": "#acbcb0" },
+    { "id": "cube", "name": "Cube", "color": "#dc9fa3" }
+  ],
+
+  "sets": [
+    { "id": "m01", "day": "d1", "floor": "main", "artist": "LILLI&EVI", "start": "22:00", "end": "00:00" },
+    { "id": "m02", "day": "d1", "floor": "main", "artist": "ROW1", "start": "00:00", "end": "02:00" },
+    { "id": "m03", "day": "d1", "floor": "main", "artist": "TANJA MIJU", "start": "02:00", "end": "04:00" },
+    { "id": "m04", "day": "d1", "floor": "main", "artist": "NATTE VISSTICK", "start": "04:00", "end": "05:30" },
+    { "id": "m05", "day": "d1", "floor": "main", "artist": "ELMEFTI", "start": "05:30", "end": "07:30" },
+
+    { "id": "b01", "day": "d1", "floor": "boiler", "artist": "RYX", "start": "00:00", "end": "02:00" },
+    { "id": "b02", "day": "d1", "floor": "boiler", "artist": "TASSERY", "start": "02:00", "end": "04:00" },
+    { "id": "b03", "day": "d1", "floor": "boiler", "artist": "BEN TECHY", "start": "04:00", "end": "06:00" },
+
+    { "id": "c01", "day": "d1", "floor": "cube", "artist": "THE SECOND I", "start": "23:00", "end": "02:00" },
+    { "id": "c02", "day": "d1", "floor": "cube", "artist": "VAGABUND", "start": "02:00", "end": "04:00" },
+    { "id": "c03", "day": "d1", "floor": "cube", "artist": "ALT8", "start": "04:00", "end": "06:00" }
+  ]
+}
